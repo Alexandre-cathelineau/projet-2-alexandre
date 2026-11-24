@@ -13,4 +13,4 @@
             				printf("Saisie invalide !\n");
             				return;
         			 } 
-car avec le Makefile ça m'a affiché une erreur et je ne comprenais pas pk
+
