@@ -100,8 +100,7 @@ int gagnant(char reponse[9])
     {
         return 1;
     }
-
-    
+    return 0
 }
 
 int nul(char reponse[9])
